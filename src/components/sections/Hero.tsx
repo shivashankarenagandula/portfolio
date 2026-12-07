@@ -166,7 +166,7 @@ export function Hero() {
             <div className="relative w-80 h-80 md:w-96 md:h-96">
               <div className="absolute inset-0 bg-gradient-to-tr from-primary-500 to-primary-600 rounded-full blur-3xl opacity-20" aria-hidden="true" />
               <Image
-                src="/profile.jpg"
+                src={`${process.env.NODE_ENV === 'production' ? '/portfolio' : ''}/profile.jpg`}
                 alt={personalInfo.name}
                 width={400}
                 height={400}
