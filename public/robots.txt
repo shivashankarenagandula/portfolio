@@ -1,0 +1,11 @@
+# Robots.txt for Enagandula Shivashankar Portfolio
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://shivashankarenagandula.github.io/sitemap.xml
+
+# Disallow private/admin areas
+Disallow: /api/
+Disallow: /_next/
+Disallow: /static/
