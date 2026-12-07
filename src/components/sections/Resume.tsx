@@ -11,8 +11,7 @@ import { Download, FileText, CheckCircle, ExternalLink } from 'lucide-react';
 export function Resume() {
   const downloadResume = () => {
     const link = document.createElement('a');
-    const basePath = process.env.NODE_ENV === 'production' ? '/portfolio' : '';
-    link.href = `${basePath}/${personalInfo.resumeFilename}`;
+    link.href = `/${personalInfo.resumeFilename}`;
     link.download = personalInfo.resumeFilename;
     link.target = '_blank';
     document.body.appendChild(link);
@@ -21,8 +20,7 @@ export function Resume() {
   };
 
   const viewResume = () => {
-    const basePath = process.env.NODE_ENV === 'production' ? '/portfolio' : '';
-    window.open(`${basePath}/${personalInfo.resumeFilename}`, '_blank');
+    window.open(`/${personalInfo.resumeFilename}`, '_blank');
   };
 
   return (
