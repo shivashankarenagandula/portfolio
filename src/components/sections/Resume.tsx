@@ -11,7 +11,7 @@ import { Download, FileText, CheckCircle, ExternalLink } from 'lucide-react';
 export function Resume() {
   const downloadResume = () => {
     const link = document.createElement('a');
-    link.href = `/${personalInfo.resumeFilename}`;
+    link.href = `/portfolio/${personalInfo.resumeFilename}`;
     link.download = personalInfo.resumeFilename;
     link.target = '_blank';
     document.body.appendChild(link);
@@ -20,7 +20,7 @@ export function Resume() {
   };
 
   const viewResume = () => {
-    window.open(`/${personalInfo.resumeFilename}`, '_blank');
+    window.open(`/portfolio/${personalInfo.resumeFilename}`, '_blank');
   };
 
   return (
